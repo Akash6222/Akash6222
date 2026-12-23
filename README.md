@@ -90,7 +90,7 @@
 
 I'm interested in opportunities involving **Linux Engineering, DevOps, Site Reliability Engineering, Infrastructure Engineering and Blockchain Infrastructure**.
 
-- 🌐 **Portfolio:** [akash-dubey.indevs.in](https://akash-dubey.indevs.in/)
+- 🌐 **Portfolio:** [akash-dubey.pages.dev](https://akash-dubey.pages.dev/)
 - 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/akash-dubey-807a6b200)
 - 🐦 **X:** [@_akash_dubey_1](https://x.com/_akash_dubey_1)
 - 💻 **GitHub:** [Akash6222](https://github.com/Akash6222)
